@@ -1,0 +1,205 @@
+{
+  "common": {
+    "loading": "Завантаження...",
+    "error": "Помилка",
+    "retry": "Повторити",
+    "close": "Закрити",
+    "confirm": "Підтвердити",
+    "cancel": "Скасувати",
+    "save": "Зберегти",
+    "level": "Рiвень",
+    "experience": "Досвід",
+    "coins": "Монети",
+    "gems": "Кристали"
+  },
+  "navigation": {
+    "academy": "Академія",
+    "expeditions": "Експедиції",
+    "heroes": "Герої",
+    "laboratory": "Лабораторія",
+    "museum": "Музей",
+    "treasury": "Скарбниця"
+  },
+  "earlyGame": {
+    "title": "Jolt Time",
+    "subtitle": "Тапай, щоб здобувати енергiю",
+    "tapScreen": {
+      "energyPerTap": "Енергiя за тап",
+      "totalTaps": "Всього тапiв",
+      "coinsEarned": "Монет зароблено",
+      "energy": "Енергiя",
+      "passiveIncome": "Пасивний дохiд",
+      "perSecond": "/с"
+    },
+    "upgrades": {
+      "title": "Покращення",
+      "subtitle": "Збiльш свою потужнiсть",
+      "energyCap1": "Максимальна енергiя",
+      "energyCap1Desc": "Збiльшує максимальний запас енергiї",
+      "tapPower1": "Сила тапу",
+      "tapPower1Desc": "Збiльшує енергiю за кожен тап",
+      "passiveIncome1": "Пасивний дохiд",
+      "passiveIncome1Desc": "Автоматично заробляє монети",
+      "energyRegen1": "Регенерацiя енергiї",
+      "energyRegen1Desc": "Прискорює вiдновлення енергiї",
+      "buy": "Купити",
+      "max": "Максимум",
+      "cost": "Вартiсть",
+      "perLevel": "за рiвень"
+    },
+    "prestige": {
+      "title": "Перевтiлення",
+      "subtitle": "Скинь прогрес для постiйних бонусiв",
+      "rebirth": "Перевтiлитися",
+      "bonusMultiplier": "Бонус: +{multiplier}x до всього",
+      "unlockAcademy": "Вiдкрити Академiю Часу"
+    },
+    "milestones": {
+      "novice": "Початкiвець",
+      "explorer": "Дослiдник",
+      "master": "Майстер",
+      "legend": "Легенда"
+    }
+  },
+  "screens": {
+    "academy": {
+      "title": "Академія Часу",
+      "subtitle": "Досліджуйте історію України",
+      "currentLevel": "Поточний рівень",
+      "nextLevel": "До наступного рівня",
+      "prestige": "Престиж",
+      "prestigeAvailable": "Доступно нове перевтілення!",
+      "prestigeButton": "Перевтілитися",
+      "statsTitle": "Ваша статистика",
+      "totalExpeditions": "Експедицій завершено",
+      "heroesUnlocked": "Героїв відкрито",
+      "artifactsCollected": "Артефактів зібрано",
+      "museumReputation": "Репутація музею"
+    },
+    "expeditions": {
+      "title": "Експедиції",
+      "subtitle": "Відправте героїв у подорож часом",
+      "active": "Активні",
+      "available": "Доступні",
+      "completed": "Завершені",
+      "duration": "Тривалість",
+      "rewards": "Нагороди",
+      "heroesRequired": "Потрібно героїв",
+      "startExpedition": "Розпочати експедицію",
+      "claimRewards": "Отримати нагороди",
+      "inProgress": "В процесі",
+      "selectHeroes": "Оберіть героїв",
+      "difficulty": {
+        "novice": "Новачок",
+        "intermediate": "Досвідчений",
+        "advanced": "Експерт",
+        "master": "Майстер"
+      }
+    },
+    "heroes": {
+      "title": "Герої",
+      "subtitle": "Зберіть команду для експедицій",
+      "collection": "Колекція",
+      "level": "Рівень",
+      "attack": "Атака",
+      "defense": "Захист",
+      "health": "Здоров'я",
+      "speed": "Швидкість",
+      "upgrade": "Покращити",
+      "equipped": "Споряджено",
+      "assigned": "На експедиції",
+      "rarity": {
+        "common": "Звичайний",
+        "rare": "Рідкісний",
+        "epic": "Епічний",
+        "legendary": "Легендарний"
+      }
+    },
+    "laboratory": {
+      "title": "Лабораторія",
+      "subtitle": "Дослідження та покращення",
+      "research": "Дослідження",
+      "crafting": "Створення",
+      "upgrades": "Покращення",
+      "availableUpgrades": "Доступні покращення",
+      "researchInProgress": "В процесі дослідження",
+      "craftArtifact": "Створити артефакт",
+      "resources": "Ресурси"
+    },
+    "museum": {
+      "title": "Музей",
+      "subtitle": "Колекція артефактів",
+      "reputation": "Репутація",
+      "collection": "Колекція",
+      "exhibits": "Експонати",
+      "donate": "Пожертвувати",
+      "nextTier": "Наступний рівень",
+      "tier": {
+        "novice": "Новачок",
+        "apprentice": "Учень",
+        "scholar": "Вчений",
+        "master": "Майстер"
+      },
+      "artifactsDonated": "Артефактів передано",
+      "exhibitsUnlocked": "Експонатів відкрито"
+    },
+    "treasury": {
+      "title": "Скарбниця",
+      "subtitle": "Управляйте ресурсами",
+      "resources": "Ресурси",
+      "dailyBonus": "Щоденний бонус",
+      "shop": "Магазин",
+      "claimDaily": "Отримати бонус",
+      "claimed": "Отримано",
+      "nextBonusIn": "Наступний бонус через",
+      "packages": "Пакети",
+      "buy": "Купити"
+    }
+  },
+  "modals": {
+    "transition": {
+      "title": "Академiя Часу Вiдкрита",
+      "description": "Вашi дослiдження змiнили саму тканину часу. Тепер ви можете дослiджувати iсторiю України через Академiю Часу.",
+      "subtitle": "Друге перевтiлення завершено",
+      "newFeatures": "Новi можливостi",
+      "features": {
+        "academy": "Академiя Часу - нова система прогресу",
+        "expeditions": "Розширенi експедицiї крiзь час",
+        "heroes": "Герої рiзних епох",
+        "museum": "Музей iсторичних артефактiв"
+      },
+      "button": "Розпочати дослiдження"
+    },
+    "levelUp": {
+      "title": "Новий рівень!",
+      "description": "Вітаємо з досягненням рівня",
+      "rewards": "Ваші нагороди",
+      "claim": "Отримати"
+    },
+    "artifactObtained": {
+      "title": "Новий артефакт!",
+      "description": "Ви знайшли",
+      "rarity": "Рідкість"
+    },
+    "heroUnlocked": {
+      "title": "Герой відкрито!",
+      "description": "До вашої команди приєднався",
+      "viewHero": "Переглянути героя"
+    },
+    "prestige": {
+      "title": "Перевтілення",
+      "description": "Скинути прогрес і отримати постійні бонуси",
+      "bonuses": "Бонуси перевтілення",
+      "confirm": "Перевтілитися",
+      "warning": "Ваш рівень буде скинуто, але ви отримаєте постійні бонуси"
+    }
+  },
+  "notifications": {
+    "expeditionComplete": "Експедицію завершено!",
+    "researchComplete": "Дослідження завершено!",
+    "artifactCrafted": "Артефакт створено!",
+    "dailyBonusClaimed": "Бонус отримано!",
+    "notEnoughResources": "Недостатньо ресурсів",
+    "heroUpgraded": "Герой покращено!"
+  }
+}

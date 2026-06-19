@@ -1,0 +1,205 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "close": "Close",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "level": "Level",
+    "experience": "Experience",
+    "coins": "Coins",
+    "gems": "Gems"
+  },
+  "navigation": {
+    "academy": "Academy",
+    "expeditions": "Expeditions",
+    "heroes": "Heroes",
+    "laboratory": "Laboratory",
+    "museum": "Museum",
+    "treasury": "Treasury"
+  },
+  "earlyGame": {
+    "title": "Jolt Time",
+    "subtitle": "Tap to earn energy",
+    "tapScreen": {
+      "energyPerTap": "Energy per tap",
+      "totalTaps": "Total taps",
+      "coinsEarned": "Coins earned",
+      "energy": "Energy",
+      "passiveIncome": "Passive income",
+      "perSecond": "/s"
+    },
+    "upgrades": {
+      "title": "Upgrades",
+      "subtitle": "Increase your power",
+      "energyCap1": "Max energy",
+      "energyCap1Desc": "Increases the maximum energy reserve",
+      "tapPower1": "Tap power",
+      "tapPower1Desc": "Increases energy per tap",
+      "passiveIncome1": "Passive income",
+      "passiveIncome1Desc": "Automatically earns coins",
+      "energyRegen1": "Energy regen",
+      "energyRegen1Desc": "Speeds up energy recovery",
+      "buy": "Buy",
+      "max": "Max",
+      "cost": "Cost",
+      "perLevel": "per level"
+    },
+    "prestige": {
+      "title": "Rebirth",
+      "subtitle": "Reset progress for permanent bonuses",
+      "rebirth": "Rebirth",
+      "bonusMultiplier": "Bonus: +{multiplier}x to everything",
+      "unlockAcademy": "Unlock Academy of Time"
+    },
+    "milestones": {
+      "novice": "Novice",
+      "explorer": "Explorer",
+      "master": "Master",
+      "legend": "Legend"
+    }
+  },
+  "screens": {
+    "academy": {
+      "title": "Academy of Time",
+      "subtitle": "Explore the history of Ukraine",
+      "currentLevel": "Current Level",
+      "nextLevel": "To next level",
+      "prestige": "Prestige",
+      "prestigeAvailable": "New rebirth available!",
+      "prestigeButton": "Rebirth",
+      "statsTitle": "Your Statistics",
+      "totalExpeditions": "Expeditions completed",
+      "heroesUnlocked": "Heroes unlocked",
+      "artifactsCollected": "Artifacts collected",
+      "museumReputation": "Museum reputation"
+    },
+    "expeditions": {
+      "title": "Expeditions",
+      "subtitle": "Send heroes on time journeys",
+      "active": "Active",
+      "available": "Available",
+      "completed": "Completed",
+      "duration": "Duration",
+      "rewards": "Rewards",
+      "heroesRequired": "Heroes required",
+      "startExpedition": "Start Expedition",
+      "claimRewards": "Claim Rewards",
+      "inProgress": "In Progress",
+      "selectHeroes": "Select Heroes",
+      "difficulty": {
+        "novice": "Novice",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "master": "Master"
+      }
+    },
+    "heroes": {
+      "title": "Heroes",
+      "subtitle": "Assemble a team for expeditions",
+      "collection": "Collection",
+      "level": "Level",
+      "attack": "Attack",
+      "defense": "Defense",
+      "health": "Health",
+      "speed": "Speed",
+      "upgrade": "Upgrade",
+      "equipped": "Equipped",
+      "assigned": "On expedition",
+      "rarity": {
+        "common": "Common",
+        "rare": "Rare",
+        "epic": "Epic",
+        "legendary": "Legendary"
+      }
+    },
+    "laboratory": {
+      "title": "Laboratory",
+      "subtitle": "Research and improvements",
+      "research": "Research",
+      "crafting": "Crafting",
+      "upgrades": "Upgrades",
+      "availableUpgrades": "Available Upgrades",
+      "researchInProgress": "Research in Progress",
+      "craftArtifact": "Craft Artifact",
+      "resources": "Resources"
+    },
+    "museum": {
+      "title": "Museum",
+      "subtitle": "Artifact collection",
+      "reputation": "Reputation",
+      "collection": "Collection",
+      "exhibits": "Exhibits",
+      "donate": "Donate",
+      "nextTier": "Next Tier",
+      "tier": {
+        "novice": "Novice",
+        "apprentice": "Apprentice",
+        "scholar": "Scholar",
+        "master": "Master"
+      },
+      "artifactsDonated": "Artifacts donated",
+      "exhibitsUnlocked": "Exhibits unlocked"
+    },
+    "treasury": {
+      "title": "Treasury",
+      "subtitle": "Manage resources",
+      "resources": "Resources",
+      "dailyBonus": "Daily Bonus",
+      "shop": "Shop",
+      "claimDaily": "Claim Bonus",
+      "claimed": "Claimed",
+      "nextBonusIn": "Next bonus in",
+      "packages": "Packages",
+      "buy": "Buy"
+    }
+  },
+  "modals": {
+    "transition": {
+      "title": "Academy of Time Unlocked",
+      "description": "Your research has changed the very fabric of time. Now you can explore the history of Ukraine through the Academy of Time.",
+      "subtitle": "Second rebirth completed",
+      "newFeatures": "New Features",
+      "features": {
+        "academy": "Academy of Time - new progression system",
+        "expeditions": "Extended expeditions through time",
+        "heroes": "Heroes from different eras",
+        "museum": "Museum of historical artifacts"
+      },
+      "button": "Begin Research"
+    },
+    "levelUp": {
+      "title": "Level Up!",
+      "description": "Congratulations on reaching level",
+      "rewards": "Your rewards",
+      "claim": "Claim"
+    },
+    "artifactObtained": {
+      "title": "New Artifact!",
+      "description": "You found",
+      "rarity": "Rarity"
+    },
+    "heroUnlocked": {
+      "title": "Hero Unlocked!",
+      "description": "Has joined your team",
+      "viewHero": "View Hero"
+    },
+    "prestige": {
+      "title": "Rebirth",
+      "description": "Reset progress and gain permanent bonuses",
+      "bonuses": "Rebirth Bonuses",
+      "confirm": "Rebirth",
+      "warning": "Your level will be reset but you will receive permanent bonuses"
+    }
+  },
+  "notifications": {
+    "expeditionComplete": "Expedition completed!",
+    "researchComplete": "Research completed!",
+    "artifactCrafted": "Artifact crafted!",
+    "dailyBonusClaimed": "Bonus claimed!",
+    "notEnoughResources": "Not enough resources",
+    "heroUpgraded": "Hero upgraded!"
+  }
+}
